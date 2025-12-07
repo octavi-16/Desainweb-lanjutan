@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fashion Elegant Shop</title>
+
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            background: #f7f1eb;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        /* NAVBAR */
+        .navbar {
+            background: #f6e7d8 !important;
+            padding: 15px 20px;
+        }
+        .navbar-brand {
+            font-family: 'Playfair Display', serif;
+            font-size: 30px;
+            font-weight: 700;
+        }
+        .nav-link {
+            color: #333 !important;
+            font-weight: 500;
+            margin-right: 15px;
+        }
+
+        /* HERO SECTION */
+        .hero-container {
+            position: relative;
+            height: 90vh;
+            background: url("https://images.unsplash.com/photo-1520975869019-6a0b88df0a3f?auto=format&w=1600&q=80") center/cover no-repeat;
+            display: flex;
+            align-items: center;
+            padding-left: 7%;
+            color: #2c2c2c;
+        }
+        .hero-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 70px;
+            font-weight: 700;
+            line-height: 1.1;
+        }
+        .hero-subtitle {
+            letter-spacing: 1px;
+            margin-bottom: 20px;
+            font-size: 18px;
+        }
+        .btn-shop {
+            background: #d7b68a;
+            border: none;
+            padding: 12px 32px;
+            border-radius: 30px;
+            font-size: 17px;
+            font-weight: 600;
+        }
+
+        /* CATEGORY */
+        .category-section {
+            background: #f4e8dd;
+            padding: 40px 0;
+            margin-top: 20px;
+        }
+        .category-item img {
+            height: 150px;
+            object-fit: cover;
+            border-radius: 12px;
+        }
+        .category-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 22px;
+            margin-top: 15px;
+        }
+
+        /* COLLECTION */
+        .collection-title {
+            font-family: 'Playfair Display', serif;
+            text-align: center;
+            font-size: 45px;
+            margin-top: 50px;
+            margin-bottom: 20px;
+        }
+        .product-card img {
+            height: 330px;
+            object-fit: cover;
+            border-radius: 12px;
+        }
+        .product-card-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 20px;
+            margin-top: 10px;
+        }
+
+        /* FOOTER */
+        footer {
+            background: #f2e4d7;
+            padding: 40px 0;
+            text-align: center;
+            margin-top: 40px;
+        }
+        footer h5 {
+            font-family: 'Playfair Display', serif;
+            font-size: 22px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg shadow-sm">
+        <div class="container-fluid">
+
+            <a class="navbar-brand" href="menu.html">FASHION SHOP</a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+
+                    <li class="nav-item">
+                        <a class="nav-link active" href="index.html">BERANDA</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="home.html">HOME</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="menu.html">MENU</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="profil.html">PROFILE</a>
+                    </li>
+
+                </ul>
+
+                <form class="d-flex">
+                    <input class="form-control me-2" type="search" placeholder="Cari fashion...">
+                    <button class="btn btn-outline-dark" type="submit">Cari</button>
+                </form>
+
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section class="hero-container">
+        <div>
+            <h1 class="hero-title">Elevate<br>Your Style!</h1>
+            <p class="hero-subtitle">Temukan gaya fashion terbaikmu di sini</p>
+            <a href="menu.html" class="btn-shop">SHOP NOW</a>
+        </div>
+    </section>
+
+    <!-- CATEGORY SECTION -->
+    <section class="category-section text-center">
+        <div class="container">
+
+            <div class="row g-4">
+
+                <div class="col-6 col-md-3 category-item">
+                    <img src="gambar/gambar5.jpg" class="w-100">
+                    <h4 class="category-title">Casual Wear</h4>
+                </div>
+
+                <div class="col-6 col-md-3 category-item">
+                    <img src="gambar/gambar4.jpg" class="w-100">
+                    <h4 class="category-title">Elegant Dress</h4>
+                </div>
+
+                <div class="col-6 col-md-3 category-item">
+                    <img src="gambar/gambar6.jpg" class="w-100">
+                    <h4 class="category-title">Trend Style</h4>
+                </div>
+
+                <div class="col-6 col-md-3 category-item">
+                    <img src="gambar/gambar7.jpg" class="w-100">
+                    <h4 class="category-title">Accessories</h4>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- COLLECTION SECTION -->
+    <h2 class="collection-title">Spring Collection</h2>
+
+    <div class="container">
+        <div class="row g-4">
+
+            <div class="col-12 col-md-4 product-card">
+                <img src="gambar/gambar8.jpg" class="w-100">
+                <h6 class="product-card-title">Elegance Dress</h6>
+            </div>
+
+            <div class="col-12 col-md-4 product-card">
+                <img src="gambar/gambar9.jpg" class="w-100">
+                <h6 class="product-card-title">Modern Green Dress</h6>
+            </div>
+
+            <div class="col-12 col-md-4 product-card">
+                <img src="gambar/gambar10.jpg" class="w-100">
+                <h6 class="product-card-title">Pink Floral Dress</h6>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+        <h5>Fashion Elegant Store</h5>
+        <p>Elevate Your Style</p>
+        <small>&copy; 2025 Fashion Store</small>
+    </footer>
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

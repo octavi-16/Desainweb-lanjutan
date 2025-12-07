@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profil – Fashion Elegant Shop</title>
+
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            background: #f7f1eb;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        /* NAVBAR */
+        .navbar {
+            background: #f6e7d8 !important;
+            padding: 15px 20px;
+        }
+        .navbar-brand {
+            font-family: 'Playfair Display', serif;
+            font-size: 30px;
+            font-weight: 700;
+        }
+        .nav-link {
+            color: #333 !important;
+            font-weight: 500;
+            margin-right: 15px;
+        }
+
+        /* PROFILE IMAGE */
+        .profile-img {
+            width: 100%;
+            max-width: 450px;
+            height: auto;
+            border-radius: 15px;
+            display: block;
+            margin: 40px auto 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+        }
+
+        /* PROFILE HEADER */
+        .profile-header {
+            text-align: center;
+            padding: 20px 20px 40px;
+        }
+        .profile-header h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 55px;
+            margin-bottom: 10px;
+        }
+        .profile-header p {
+            font-size: 18px;
+            max-width: 700px;
+            margin: auto;
+        }
+
+        /* ABOUT SECTION */
+        .about-box {
+            background: #ffffff;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            margin-bottom: 30px;
+        }
+
+        /* CONTACT */
+        .contact-box {
+            background: #f6e7d8;
+            padding: 30px;
+            border-radius: 15px;
+            margin-top: 20px;
+        }
+        .contact-box h3 {
+            font-family: 'Playfair Display', serif;
+        }
+        .icon-circle {
+            width: 45px;
+            height: 45px;
+            background: #d7b68a;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 20px;
+            margin-right: 12px;
+        }
+
+        /* FOOTER */
+        footer {
+            background: #f2e4d7;
+            padding: 40px 0;
+            text-align: center;
+            margin-top: 60px;
+        }
+        footer h5 {
+            font-family: 'Playfair Display', serif;
+            font-size: 22px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg shadow-sm">
+        <div class="container-fluid">
+
+            <a class="navbar-brand" href="menu.html">FASHION SHOP</a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">BERANDA</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="home.html">HOME</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="menu.html">MENU</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link active" href="profil.html">PROFILE</a>
+                    </li>
+
+                </ul>
+
+                <form class="d-flex">
+                    <input class="form-control me-2" type="search" placeholder="Cari fashion...">
+                    <button class="btn btn-outline-dark" type="submit">Cari</button>
+                </form>
+
+            </div>
+        </div>
+    </nav>
+
+    <!-- PROFILE IMAGE (di bagian atas) -->
+    <img src="gambar/gambarr.png"
+         class="profile-img"
+         alt="Foto Toko Fashion">
+
+    <!-- PROFILE HEADER -->
+    <section class="profile-header">
+        <h1>Profil Fashion Elegant Shop</h1>
+        <p>Fashion Elegant Shop adalah toko fashion modern yang menyediakan berbagai pilihan pakaian berkualitas tinggi dengan gaya elegan, trendy, dan tetap nyaman digunakan. Kami hadir untuk membantu setiap wanita tampil percaya diri dalam setiap momen.</p>
+    </section>
+
+    <div class="container">
+
+        <!-- ABOUT SECTION -->
+        <div class="about-box">
+            <h3 class="mb-3" style="font-family: 'Playfair Display', serif;">Tentang Kami</h3>
+            <p>
+                Didirikan pada tahun 2020, Fashion Elegant Shop lahir dari keinginan untuk menghadirkan fashion yang <b>elegan, berkualitas, dan terjangkau</b>. 
+                Kami memberikan berbagai pilihan fashion untuk wanita dari berbagai kalangan, mulai dari casual, formal, hingga elegant premium.
+            </p>
+            <p>
+                Setiap koleksi kami dipilih secara selektif dengan memperhatikan kualitas bahan, detail jahitan, dan kenyamanan pengguna. 
+                Fashion bagi kami bukan hanya pakaian — tetapi cara mengekspresikan diri dan meningkatkan kepercayaan diri.
+            </p>
+        </div>
+
+        <!-- CONTACT SECTION -->
+        <div class="contact-box">
+            <h3 class="mb-4">Kontak Kami</h3>
+
+            <div class="row g-3">
+
+                <!-- Telepon -->
+                <div class="col-12 col-md-4 d-flex">
+                    <div class="icon-circle">
+                        <i class="bi bi-telephone"></i>
+                    </div>
+                    <div>
+                        <h6>Telepon</h6>
+                        <p>+62 812 3456 7890</p>
+                    </div>
+                </div>
+
+                <!-- Email -->
+                <div class="col-12 col-md-4 d-flex">
+                    <div class="icon-circle">
+                        <i class="bi bi-envelope"></i>
+                    </div>
+                    <div>
+                        <h6>Email</h6>
+                        <p>fashion.elegantshop@gmail.com</p>
+                    </div>
+                </div>
+
+                <!-- Alamat -->
+                <div class="col-12 col-md-4 d-flex">
+                    <div class="icon-circle">
+                        <i class="bi bi-geo-alt"></i>
+                    </div>
+                    <div>
+                        <h6>Alamat</h6>
+                        <p>Jl. Melati Indah No. 22, Jakarta</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+        <h5>Fashion Elegant Store</h5>
+        <p>Elevate Your Style</p>
+        <small>&copy; 2025 Fashion Store</small>
+    </footer>
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

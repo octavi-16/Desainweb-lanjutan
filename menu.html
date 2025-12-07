@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu – Fashion Elegant Shop</title>
+
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            background: #f7f1eb;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        /* NAVBAR */
+        .navbar {
+            background: #f6e7d8 !important;
+            padding: 15px 20px;
+        }
+        .navbar-brand {
+            font-family: 'Playfair Display', serif;
+            font-size: 30px;
+            font-weight: 700;
+        }
+        .nav-link {
+            color: #333 !important;
+            font-weight: 500;
+            margin-right: 15px;
+        }
+
+        /* TITLE */
+        .menu-title {
+            font-family: 'Playfair Display', serif;
+            text-align: center;
+            font-size: 50px;
+            margin: 40px 0 20px;
+        }
+        .menu-sub {
+            text-align: center;
+            margin-bottom: 40px;
+            letter-spacing: 1px;
+        }
+
+        /* PRODUCT CARD */
+        .product-card {
+            background: #ffffff;
+            border-radius: 12px;
+            padding: 15px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            transition: 0.3s;
+        }
+        .product-card:hover {
+            transform: translateY(-5px);
+        }
+        .product-card img {
+            height: 320px;
+            object-fit: cover;
+            border-radius: 12px;
+            width: 100%;
+        }
+        .product-name {
+            font-family: 'Playfair Display', serif;
+            margin-top: 12px;
+            font-size: 20px;
+        }
+        .product-price {
+            color: #b48b60;
+            font-weight: 600;
+            margin-bottom: 10px;
+        }
+        .btn-buy {
+            background: #d7b68a;
+            border: none;
+            padding: 8px 20px;
+            border-radius: 30px;
+            font-size: 15px;
+            font-weight: 600;
+            color: #fff;
+        }
+
+        /* FOOTER */
+        footer {
+            background: #f2e4d7;
+            padding: 40px 0;
+            text-align: center;
+            margin-top: 60px;
+        }
+        footer h5 {
+            font-family: 'Playfair Display', serif;
+            font-size: 22px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg shadow-sm">
+        <div class="container-fluid">
+
+            <a class="navbar-brand" href="menu.html">FASHION SHOP</a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">BERANDA</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="home.html">HOME</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link active" href="menu.html">MENU</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="profil.html">PROFILE</a>
+                    </li>
+
+                </ul>
+
+                <form class="d-flex">
+                    <input class="form-control me-2" type="search" placeholder="Cari fashion...">
+                    <button class="btn btn-outline-dark" type="submit">Cari</button>
+                </form>
+
+            </div>
+        </div>
+    </nav>
+
+    <!-- TITLE -->
+    <h1 class="menu-title">Our Fashion Collection</h1>
+    <p class="menu-sub">Temukan berbagai pilihan fashion terbaik untuk menemani gayamu</p>
+
+    <!-- PRODUCT LIST -->
+    <div class="container">
+        <div class="row g-4">
+
+            <!-- Produk 1 -->
+            <div class="col-12 col-md-4">
+                <div class="product-card">
+                    <img src="gambar/gambar8.jpg">
+                    <h4 class="product-name">Elegant Dress</h4>
+                    <p class="product-price">Rp 320.000</p>
+                    <button class="btn-buy w-100">Beli Sekarang</button>
+                </div>
+            </div>
+
+            <!-- Produk 2 -->
+            <div class="col-12 col-md-4">
+                <div class="product-card">
+                    <img src="gambar/gambar11.jpg">
+                    <h4 class="product-name">Green Modern Dress</h4>
+                    <p class="product-price">Rp 295.000</p>
+                    <button class="btn-buy w-100">Beli Sekarang</button>
+                </div>
+            </div>
+
+            <!-- Produk 3 -->
+            <div class="col-12 col-md-4">
+                <div class="product-card">
+                    <img src="gambar/gambar12.jpg">
+                    <h4 class="product-name">Cream Long Dress</h4>
+                    <p class="product-price">Rp 350.000</p>
+                    <button class="btn-buy w-100">Beli Sekarang</button>
+                </div>
+            </div>
+
+            <!-- Produk 4 -->
+            <div class="col-12 col-md-4">
+                <div class="product-card">
+                    <img src="gambar/gambar10.jpg">
+                    <h4 class="product-name">Pink Floral Dress</h4>
+                    <p class="product-price">Rp 310.000</p>
+                    <button class="btn-buy w-100">Beli Sekarang</button>
+                </div>
+            </div>
+
+            <!-- Produk 5 -->
+            <div class="col-12 col-md-4">
+                <div class="product-card">
+                    <img src="gambar/gambar13.jpg">
+                    <h4 class="product-name">White Blouse Elegant</h4>
+                    <p class="product-price">Rp 210.000</p>
+                    <button class="btn-buy w-100">Beli Sekarang</button>
+                </div>
+            </div>
+
+            <!-- Produk 6 -->
+            <div class="col-12 col-md-4">
+                <div class="product-card">
+                    <img src="gambar/gambar14.jpg">
+                    <h4 class="product-name">Office Women Blazer</h4>
+                    <p class="product-price">Rp 430.000</p>
+                    <button class="btn-buy w-100">Beli Sekarang</button>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+        <h5>Fashion Elegant Store</h5>
+        <p>Elevate Your Style</p>
+        <small>&copy; 2025 Fashion Store</small>
+    </footer>
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
+
